@@ -1,0 +1,5 @@
+.env
+.env.*
+*.secret.yaml
+*.secret.yml
+secrets/
